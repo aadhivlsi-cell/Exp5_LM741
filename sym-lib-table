@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "BufferLib")(type "KiCad")(uri "${KIPRJMOD}/BufferLib.kicad_sym")(options "")(descr "Experiment 5 symbols"))
+)

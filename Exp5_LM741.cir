@@ -1,0 +1,8 @@
+* Exp5_LM741 (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+r1 vout 0 10k
+xu1 unconnected__u1_null1_pad1 vout vin vee unconnected__u1_null2_pad5 vout vcc unconnected__u1_nc_pad8 lm_741
+v1 vin 0 sine
+v2 vcc 0 15V
+v3 vee 0 -15V
+.end
